@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <section id="loginScreen" class="card small">
+    <h1>School Management Login</h1>
+    <label>Username <input id="username" type="text" autocomplete="off"></label>
+    <label>Password <input id="password" type="password"></label>
+    <button id="btnLogin" class="btn blue wide">Login</button>
+    <p id="loginMsg" class="msg"></p>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section id="dashboardScreen" class="card small hidden">
+    <h1>School Management Dashboard</h1>
+    <p class="sub">Choose which module you want to manage</p>
+    <button class="btn blue wide menu" data-module="student">Student Module</button>
+    <button class="btn green wide menu" data-module="teacher">Teacher Module</button>
+    <button class="btn orange wide menu" data-module="course">Course Module</button>
+    <button class="btn purple wide menu" data-module="attendance">Attendance Module</button>
+    <button class="btn red wide menu" data-module="feedback">Feedback Module</button>
+    <button id="btnLogout" class="btn dark wide menu">Logout</button>
+  </section>
+
+  <!-- MODULE SCREEN (used for Student, Teacher and Course) -->
+  <section id="moduleScreen" class="card hidden">
+    <h1 id="moduleTitle"></h1>
+
+    <form id="moduleForm" autocomplete="off">
+      <div id="formFields" class="grid"></div>
+    </form>
+
+    <div class="buttons">
+      <button id="btnAdd" class="btn green">Add</button>
+      <button id="btnUpdate" class="btn blue">Update</button>
+      <button id="btnDelete" class="btn red">Delete</button>
+      <button id="btnSearch" class="btn orange">Search</button>
+      <button id="btnClear" class="btn gray">Clear</button>
+      <button id="btnBack" class="btn dark">Back</button>
+    </div>
+
+    <p id="moduleMsg" class="msg"></p>
+
+    <h2 id="tableTitle"></h2>
+    <div class="tablewrap">
+      <table>
+        <thead id="tableHead"></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

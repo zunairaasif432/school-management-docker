@@ -1,0 +1,86 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #e6f0fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 12px;
+}
+
+.hidden { display: none !important; }
+
+.card {
+  --accent: #191970;
+  background: #fff;
+  width: 100%;
+  max-width: 900px;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+.card.small { max-width: 420px; margin-top: 60px; }
+
+h1 { text-align: center; color: var(--accent); margin-top: 0; }
+h2 { color: var(--accent); font-size: 18px; margin-bottom: 8px; }
+.sub { text-align: center; margin-top: -8px; margin-bottom: 20px; }
+
+label { display: block; font-weight: bold; font-size: 14px; margin-bottom: 12px; }
+input, select {
+  width: 100%;
+  margin-top: 4px;
+  padding: 9px 10px;
+  font-size: 14px;
+  border: 1px solid #b8c4d0;
+  border-radius: 6px;
+}
+input:focus, select:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 20px;
+}
+
+.btn {
+  border: none;
+  color: #fff;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover { opacity: 0.88; }
+.wide { width: 100%; }
+.menu { display: block; margin-bottom: 12px; padding: 13px; font-size: 16px; }
+.blue { background: #4682b4; }
+.green { background: #228b22; }
+.orange { background: #ff8c00; }
+.red { background: #dc143c; }
+.purple { background: #8a2be2; }
+.gray { background: #808080; }
+.dark { background: #333; }
+
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 10px 0; }
+
+.msg { text-align: center; font-weight: bold; min-height: 22px; margin: 8px 0; }
+.msg.ok { color: #0a7a0a; }
+.msg.error { color: #c00; }
+
+.tablewrap { overflow-x: auto; max-height: 280px; overflow-y: auto; border: 1px solid #d5dde5; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { background: var(--accent); color: #fff; position: sticky; top: 0; }
+th, td { padding: 8px 10px; text-align: left; white-space: nowrap; }
+tbody tr:nth-child(even) { background: #f3f7fb; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: #dbe8f5; }
+tbody tr.selected { background: #cfe3f7; }
+.empty { text-align: center; color: #777; cursor: default; }
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}
